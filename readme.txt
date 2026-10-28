@@ -5,7 +5,7 @@ Tags: city, state, postcode, geonames, google maps
 Requires at least: 5.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.1.2
+Stable tag: 2.2.0
 WC requires at least: 5.6
 WC tested up to: 11.1.0
 License: GNU General Public License v3 or later
@@ -29,6 +29,7 @@ Adds to WooCommerce an automatic city name generated from the postcode.
 * If the postcode is shared by more than one city, the customer can select the correct city name from the list returned by GeoNames or Google Maps.
 * If the city is not in the list or cannot be found in either API, the customer can manually enter their city name.
 * It also selects the province (state), as long as the name matches the one obtained from GeoNames or Google Maps.
+* Contextual help on the settings page, explaining every setting without leaving the screen.
 
 = Translations =
 * English: by [Art Project Group](https://artprojectgroup.es/) (default language).
@@ -36,6 +37,8 @@ Adds to WooCommerce an automatic city name generated from the postcode.
 
 = More information =
 You can learn more about **WC - APG City** on our [official website](https://artprojectgroup.es/plugins-para-woocommerce/wc-apg-city), and follow the development on [GitHub](https://github.com/artprojectgroup/wc-apg-city).
+
+You can also read the [full documentation](https://artprojectgroup.es/documentacion/wc-apg-poblacion), with every setting explained one by one.
 
 == Installation ==
 1. Install the plugin in one of the following ways:
@@ -53,7 +56,7 @@ Just select between the GeoNames API and the Google Maps API, and add your own G
 It depends on many factors, but the one that has given us the best results is the GeoNames API. In any case, if no result is found in the selected API, it will search again in the other API.
 
 = Where can I get support? =
-**WC - APG City** is a free plugin. **Art Project Group** does not provide free technical support, but offers a paid [technical support](https://artprojectgroup.es/tienda/ticket-de-soporte) service for installation and configuration.
+**WC - APG City** is a free plugin. **Art Project Group** does not provide free technical support, but offers a paid [technical support](https://artprojectgroup.es/tienda/soporte-tecnico) service for installation and configuration.
 
 == Screenshots ==
 1. Screenshot of WC - APG City.
@@ -61,6 +64,9 @@ It depends on many factors, but the one that has given us the best results is th
 3. Screenshot of WC - APG City. Billing and shipping forms. Checkout block.
 
 == Changelog ==
+= 2.2.0 =
+* Contextual help on the settings page, explaining every setting without leaving the screen.
+
 = 2.1.2 =
 * Fixed: on a classic checkout the city field stopped filling in, because the plugin loaded the Checkout block script instead of the classic one.
 = 2.1.1 =

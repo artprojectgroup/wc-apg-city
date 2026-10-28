@@ -12,7 +12,7 @@ Tested up to: 7.2
 
 Requires PHP: 7.4
 
-Stable tag: 2.1.2
+Stable tag: 2.2.0
 
 WC requires at least: 5.6
 
@@ -43,6 +43,7 @@ Añade a WooCommerce un nombre de población automático generado a partir del c
 - En caso de que el código postal sea compartido por más de una población, el cliente podrá seleccionar el nombre de la población correcto del listado devuelto por GeoNames o Google Maps.
 - Si la población no está en el listado o no se encuentra en ninguna de las dos API, el cliente puede introducir manualmente el nombre de su población.
 - También selecciona la provincia (estado), siempre que el nombre coincida con el obtenido de GeoNames o Google Maps.
+- Ayuda contextual en la página de ajustes, que explica cada opción sin salir de la pantalla.
 
 ### Traducciones
 
@@ -52,6 +53,8 @@ Añade a WooCommerce un nombre de población automático generado a partir del c
 ### Más información
 
 Puedes obtener más información sobre **WC - APG City** en nuestro [sitio web oficial](https://artprojectgroup.es/plugins-para-woocommerce/wc-apg-city) y seguir el desarrollo en [GitHub](https://github.com/artprojectgroup/wc-apg-city).
+
+Tienes la [documentación completa](https://artprojectgroup.es/documentacion/wc-apg-poblacion), con cada ajuste explicado uno a uno.
 
 ## Instalación
 
@@ -74,9 +77,13 @@ Depende de muchos factores, pero la que mejores resultados nos ha dado es la API
 
 ### ¿Dónde puedo obtener soporte?
 
-**WC - APG City** es un plugin gratuito. **Art Project Group** no proporciona soporte técnico gratuito, pero ofrece un servicio de [soporte técnico](https://artprojectgroup.es/tienda/ticket-de-soporte) de pago para instalación y configuración.
+**WC - APG City** es un plugin gratuito. **Art Project Group** no proporciona soporte técnico gratuito, pero ofrece un servicio de [soporte técnico](https://artprojectgroup.es/tienda/soporte-tecnico) de pago para instalación y configuración.
 
 ## Changelog
+
+### 2.2.0
+
+- Ayuda contextual en la página de ajustes, que explica cada opción sin salir de la pantalla.
 
 ### 2.1.2
 

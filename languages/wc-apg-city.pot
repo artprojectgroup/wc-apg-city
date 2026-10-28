@@ -30,6 +30,7 @@ msgid "APG City"
 msgstr ""
 
 #: includes/formulario.php:122
+#: includes/clases/class-apg-city-help.php:124
 msgid "Block fields"
 msgstr ""
 
@@ -52,6 +53,7 @@ msgid "Create your own username in %s."
 msgstr ""
 
 #: includes/formulario.php:104
+#: includes/clases/class-apg-city-help.php:115
 msgid "Default option"
 msgstr ""
 
@@ -84,6 +86,7 @@ msgid "Follow us:"
 msgstr ""
 
 #: includes/formulario.php:87
+#: includes/clases/class-apg-city-help.php:105
 msgid "GeoNames username"
 msgstr ""
 
@@ -106,6 +109,7 @@ msgid "Google API key missing."
 msgstr ""
 
 #: includes/formulario.php:70
+#: includes/clases/class-apg-city-help.php:106
 msgid "Google Maps API Key"
 msgstr ""
 
@@ -118,6 +122,7 @@ msgid "If you enjoy this plugin and find it helpful, please make a donation:"
 msgstr ""
 
 #: includes/formulario.php:131
+#: includes/clases/class-apg-city-help.php:125
 msgid "Locked fields background"
 msgstr ""
 
@@ -154,6 +159,7 @@ msgid "Once Monthly"
 msgstr ""
 
 #: includes/formulario.php:113
+#: includes/clases/class-apg-city-help.php:116
 msgid "Option to switch"
 msgstr ""
 
@@ -184,6 +190,7 @@ msgid "Postal code lookup is not available right now."
 msgstr ""
 
 #: includes/formulario.php:56
+#: includes/clases/class-apg-city-help.php:104
 msgid "Select a public API"
 msgstr ""
 
@@ -241,4 +248,103 @@ msgstr ""
 
 #: apg-city.php:122
 msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:58
+msgid "More help"
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:59
+msgid "Full documentation"
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:101
+msgid "The lookup service"
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:103
+msgid ""
+"When the customer types their postcode, the plugin asks a public service "
+"which towns it belongs to and turns the city field into a list to pick from. "
+"It works on the classic checkout and on the checkout block, and it needs an "
+"account with one of the two services: both are free to start with and both "
+"ask you to register."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:104
+msgid ""
+"which service answers: GeoNames or Google Maps. Each one asks for its own "
+"credential, and the screen only shows the one belonging to your choice."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:105
+msgid ""
+"the user you registered at geonames.org. Remember to enable the free web "
+"services in your GeoNames account, because the account alone does not answer "
+"queries."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:106
+msgid ""
+"your key from the Google Cloud console, with the Geocoding API switched on. "
+"Google bills by the number of lookups, so it is worth restricting the key to "
+"your own domain."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:107
+msgid "Fewer lookups"
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:107
+msgid ""
+"the plugin keeps its own copy of the GeoNames postcodes and refreshes it "
+"once a month, so the usual postcodes are answered from your own database "
+"without going out to the internet, and the service is only asked for what is "
+"missing."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:112
+msgid "The field"
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:114
+msgid ""
+"What the customer reads in the city field while it is being filled in for "
+"them."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:115
+msgid ""
+"the first line of the list, the one shown before choosing, such as Select "
+"your town."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:116
+msgid ""
+"the last line of the list, the one that turns it back into a normal box so "
+"the customer can type. It is the way out for a town the service does not "
+"know, and leaving it is asking for abandoned orders."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:121
+msgid "Locking"
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:123
+msgid ""
+"Whether the customer can correct what the lookup wrote. Locking is for shops "
+"that invoice or ship by exact address and cannot afford a town typed by hand."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:124
+msgid ""
+"leaves the city and the state as read-only once the postcode has filled "
+"them, so they can only be changed by changing the postcode."
+msgstr ""
+
+#: includes/clases/class-apg-city-help.php:125
+msgid ""
+"the colour those two fields take while they are locked, so it is clear they "
+"are not broken but filled in. Pick it from the palette or write the HEX "
+"value, such as #eeeeee."
 msgstr ""

@@ -2,7 +2,7 @@
 /*
 Plugin Name: WC - APG City
 Requires Plugins: woocommerce
-Version: 2.1.2
+Version: 2.2.0
 Plugin URI: https://wordpress.org/plugins/wc-apg-city/
 Description: Adds automatic city detection from postcode to WooCommerce.
 Author URI: https://artprojectgroup.es/
@@ -36,7 +36,7 @@ define( 'DIRECCION_apg_city', plugin_basename( __FILE__ ) );
  * Constante con la versión actual del plugin.
  * @var string
  */
-define( 'VERSION_apg_city', '2.1.2' );
+define( 'VERSION_apg_city', '2.2.0' );
 
 /**
  * Devuelve los ajustes del plugin con todas las claves presentes.
@@ -190,7 +190,14 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) || is_network_only_plugin
 	 * @return void
 	 */
 	function apg_city_admin_menu() {
-		add_submenu_page( 'woocommerce', __( 'APG City', 'wc-apg-city' ), __( 'City field', 'wc-apg-city' ), 'manage_woocommerce', 'wc-apg-city', 'apg_city_tab' );
+		$apg_city_pantalla = add_submenu_page( 'woocommerce', __( 'APG City', 'wc-apg-city' ), __( 'City field', 'wc-apg-city' ), 'manage_woocommerce', 'wc-apg-city', 'apg_city_tab' );
+
+		// Ayuda contextual. Se engancha al hook que devuelve add_submenu_page() para que sólo se
+		// cargue en esta pantalla y no en el resto del escritorio.
+		if ( $apg_city_pantalla ) {
+			include_once plugin_dir_path( __FILE__ ) . 'includes/clases/class-apg-city-help.php';
+			add_action( 'load-' . $apg_city_pantalla, [ 'APG_City_Help', 'add_tabs' ] );
+		}
 	}
 	add_action( 'admin_menu', 'apg_city_admin_menu', 15 );
 
