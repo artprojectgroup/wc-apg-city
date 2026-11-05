@@ -9,15 +9,13 @@ Tags: city, state, postcode, geonames, google maps
 Requires at least: 5.1
 
 Tested up to: 7.2
-
 Requires PHP: 7.4
 
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 
 WC requires at least: 5.6
 
-WC tested up to: 11.1.0
-
+WC tested up to: 11.2.1
 License: GNU General Public License v3 or later
 
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -52,7 +50,7 @@ Añade a WooCommerce un nombre de población automático generado a partir del c
 
 ### Más información
 
-Puedes obtener más información sobre **WC - APG City** en nuestro [sitio web oficial](https://artprojectgroup.es/plugins-para-woocommerce/wc-apg-city) y seguir el desarrollo en [GitHub](https://github.com/artprojectgroup/wc-apg-city).
+Puedes obtener más información sobre **WC - APG City** en nuestro [sitio web oficial](https://artprojectgroup.es/plugins-para-woocommerce/wc-apg-poblacion) y seguir el desarrollo en [GitHub](https://github.com/artprojectgroup/wc-apg-city).
 
 Tienes la [documentación completa](https://artprojectgroup.es/documentacion/wc-apg-poblacion), con cada ajuste explicado uno a uno.
 
@@ -80,6 +78,9 @@ Depende de muchos factores, pero la que mejores resultados nos ha dado es la API
 **WC - APG City** es un plugin gratuito. **Art Project Group** no proporciona soporte técnico gratuito, pero ofrece un servicio de [soporte técnico](https://artprojectgroup.es/tienda/soporte-tecnico) de pago para instalación y configuración.
 
 ## Changelog
+
+### 2.2.1
+- Los enlaces a la web, a la documentación, a la donación y al soporte se abren en el idioma de quien mira la pantalla.
 
 ### 2.2.0
 

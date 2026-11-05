@@ -6,10 +6,10 @@
  * y documentación/soporte dentro del panel de administración.
  *
  * Variables esperadas en el *scope* del include:
- * - $apg_city['donacion']    URL para donaciones.
+ * - apg_city_enlace( 'donacion' )    URL para donaciones.
  * - $apg_city['plugin']      Nombre legible del plugin.
- * - $apg_city['plugin_url']  URL de la documentación/sitio del plugin.
- * - $apg_city['soporte']     URL de la página de soporte.
+ * - apg_city_enlace( 'plugin_url' )  URL de la documentación/sitio del plugin.
+ * - apg_city_enlace( 'soporte' )     URL de la página de soporte.
  * - $apg_city['plugin_uri']  URL del listado en WordPress.org.
  *
  * @package   WC_APG_City
@@ -26,7 +26,7 @@ defined( 'ABSPATH' ) || exit;
       <p>
         <?php esc_html_e( 'If you enjoy this plugin and find it helpful, please make a donation:', 'wc-apg-city' ); ?>
       </p>
-      <p><a href="<?php echo esc_url( $apg_city['donacion'] ); ?>" target="_blank" title="<?php esc_attr_e( 'Make a donation by ', 'wc-apg-city' ); ?>APG"><span class="genericon genericon-cart"></span></a></p>
+      <p><a href="<?php echo esc_url( apg_city_enlace( 'donacion' ) ); ?>" target="_blank" title="<?php esc_attr_e( 'Make a donation by ', 'wc-apg-city' ); ?>APG"><span class="genericon genericon-cart"></span></a></p>
     </div>
     <div class="columna">
       <p>Art Project Group:</p>
@@ -60,7 +60,7 @@ defined( 'ABSPATH' ) || exit;
       <p>
         <?php esc_html_e( 'Documentation and Support:', 'wc-apg-city' ); ?>
       </p>
-      <p><a href="<?php echo esc_url( $apg_city['plugin_url'] ); ?>" title="<?php echo esc_attr( $apg_city['plugin'] ); ?>"><span class="genericon genericon-book"></span></a> <a href="<?php echo esc_url( $apg_city['soporte'] ); ?>" title="<?php esc_attr_e( 'Support', 'wc-apg-city' ); ?>"><span class="genericon genericon-cog"></span></a></p>
+      <p><a href="<?php echo esc_url( apg_city_enlace( 'plugin_url' ) ); ?>" title="<?php echo esc_attr( $apg_city['plugin'] ); ?>"><span class="genericon genericon-book"></span></a> <a href="<?php echo esc_url( apg_city_enlace( 'soporte' ) ); ?>" title="<?php esc_attr_e( 'Support', 'wc-apg-city' ); ?>"><span class="genericon genericon-cog"></span></a></p>
     </div>
   </div>
   <!-- Fila final: Valoración -->

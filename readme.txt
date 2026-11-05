@@ -1,13 +1,13 @@
 === WC - APG City ===
 Contributors: artprojectgroup
-Donate link: https://artprojectgroup.es/tienda/donacion
+Donate link: https://artprojectgroup.com/shop/donation
 Tags: city, state, postcode, geonames, google maps
 Requires at least: 5.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 WC requires at least: 5.6
-WC tested up to: 11.1.0
+WC tested up to: 11.2.1
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -32,13 +32,13 @@ Adds to WooCommerce an automatic city name generated from the postcode.
 * Contextual help on the settings page, explaining every setting without leaving the screen.
 
 = Translations =
-* English: by [Art Project Group](https://artprojectgroup.es/) (default language).
-* Spanish: by [Art Project Group](https://artprojectgroup.es/).
+* English: by [Art Project Group](https://artprojectgroup.com/) (default language).
+* Spanish: by [Art Project Group](https://artprojectgroup.com/).
 
 = More information =
-You can learn more about **WC - APG City** on our [official website](https://artprojectgroup.es/plugins-para-woocommerce/wc-apg-city), and follow the development on [GitHub](https://github.com/artprojectgroup/wc-apg-city).
+You can learn more about **WC - APG City** on our [official website](https://artprojectgroup.com/woocommerce-plugins/wc-apg-city), and follow the development on [GitHub](https://github.com/artprojectgroup/wc-apg-city).
 
-You can also read the [full documentation](https://artprojectgroup.es/documentacion/wc-apg-poblacion), with every setting explained one by one.
+You can also read the [full documentation](https://artprojectgroup.com/documentation/wc-apg-city), with every setting explained one by one.
 
 == Installation ==
 1. Install the plugin in one of the following ways:
@@ -56,7 +56,7 @@ Just select between the GeoNames API and the Google Maps API, and add your own G
 It depends on many factors, but the one that has given us the best results is the GeoNames API. In any case, if no result is found in the selected API, it will search again in the other API.
 
 = Where can I get support? =
-**WC - APG City** is a free plugin. **Art Project Group** does not provide free technical support, but offers a paid [technical support](https://artprojectgroup.es/tienda/soporte-tecnico) service for installation and configuration.
+**WC - APG City** is a free plugin. **Art Project Group** does not provide free technical support, but offers a paid [technical support](https://artprojectgroup.com/shop/technical-support) service for installation and configuration.
 
 == Screenshots ==
 1. Screenshot of WC - APG City.
@@ -64,6 +64,8 @@ It depends on many factors, but the one that has given us the best results is th
 3. Screenshot of WC - APG City. Billing and shipping forms. Checkout block.
 
 == Changelog ==
+= 2.2.1 =
+* The links to the website, the documentation, the donation and the support now open in the language of whoever is looking at the screen.
 = 2.2.0 =
 * Contextual help on the settings page, explaining every setting without leaving the screen.
 
@@ -203,7 +205,7 @@ It depends on many factors, but the one that has given us the best results is th
 == Thanks ==
 Thanks to everyone who uses the plugin, helps improve it, makes a donation or encourages us with their comments.
 
-If you find this plugin useful, you can support its development with a [small donation](https://artprojectgroup.es/tienda/donacion).
+If you find this plugin useful, you can support its development with a [small donation](https://artprojectgroup.com/shop/donation).
 
 == External Services ==
 1. To the GeoNames services, to download and update, on a monthly basis, the full local database of cities and postcodes, as well as to perform queries to its API when there is no information in the local database.

@@ -41,14 +41,14 @@ $tab = 1;
 	<h2>
 		<?php esc_html_e( 'WC - APG City Options', 'wc-apg-city' ); ?>
 	</h2>
-	<h3><a href="<?php echo esc_url( $apg_city['plugin_url'] ); ?>" title="Art Project Group"><?php echo esc_html( $apg_city['plugin'] ); ?></a></h3>
+	<h3><a href="<?php echo esc_url( apg_city_enlace( 'plugin_url' ) ); ?>" title="Art Project Group"><?php echo esc_html( $apg_city['plugin'] ); ?></a></h3>
 	<p>
 		<?php esc_html_e( 'Add automatic city selection from postcode to WooCommerce.', 'wc-apg-city' ); ?>
 	</p>
 	<?php include( 'cuadro-informacion.php' ); ?>
 	<form id="formulario" method="post" action="options.php">
 		<?php settings_fields( 'apg_city_settings_group' ); ?>
-		<div class="cabecera"> <a href="<?php echo esc_url( $apg_city['plugin_url'] ); ?>" title="<?php echo esc_attr( $apg_city['plugin'] ); ?>" target="_blank"><img src="<?php echo esc_url( plugins_url( '../assets/images/cabecera.jpg', __FILE__ ) ); ?>" class="imagen" alt="<?php echo esc_attr( $apg_city['plugin'] ); ?>" /></a> </div>
+		<div class="cabecera"> <a href="<?php echo esc_url( apg_city_enlace( 'plugin_url' ) ); ?>" title="<?php echo esc_attr( $apg_city['plugin'] ); ?>" target="_blank"><img src="<?php echo esc_url( plugins_url( '../assets/images/cabecera.jpg', __FILE__ ) ); ?>" class="imagen" alt="<?php echo esc_attr( $apg_city['plugin'] ); ?>" /></a> </div>
 		<table class="form-table apg-table">
 			<tr valign="top">
 				<th scope="row" class="titledesc">
