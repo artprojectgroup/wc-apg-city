@@ -54,6 +54,8 @@ Puedes obtener más información sobre **WC - APG City** en nuestro [sitio web o
 
 Tienes la [documentación completa](https://artprojectgroup.es/documentacion/wc-apg-poblacion), con cada ajuste explicado uno a uno.
 
+Y puedes probarlo ya en la [demo](https://demos.artprojectgroup.es/wc-apg-city/): un WordPress completo que se abre en tu propio navegador, con el plugin ya instalado y configurado.
+
 ## Instalación
 
 1. Instala el plugin de una de estas formas:

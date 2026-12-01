@@ -40,6 +40,8 @@ You can learn more about **WC - APG City** on our [official website](https://art
 
 You can also read the [full documentation](https://artprojectgroup.com/documentation/wc-apg-city), with every setting explained one by one.
 
+Or try it right now in the [live demo](https://demos.artprojectgroup.com/wc-apg-city/): a complete WordPress that opens in your own browser, with the plugin already installed and set up.
+
 == Installation ==
 1. Install the plugin in one of the following ways:
  * Upload the `wc-apg-city` folder to the `/wp-content/plugins/` directory via FTP.
