@@ -119,7 +119,7 @@ It depends on many factors, but the one that has given us the best results is th
 * Minor fix.
 = 1.3.0.1 =
 * Minor fix.
-= 1.3 =
+= 1.3.0 =
 * Added new functionality to block fields. **Update sponsored by [Gardiun](https://gardiun.com/)**.
 * New JavaScript functions and controls.
 * Screenshot updated.
@@ -129,13 +129,13 @@ It depends on many factors, but the one that has given us the best results is th
 * Screenshot updated.
 = 1.2.0.1 =
 * Minor fix.
-= 1.2 =
+= 1.2.0 =
 * Two new fields have been added to customize texts.
 = 1.1.0.2 =
 * Minor fix.
 = 1.1.0.1 =
 * Minor fix.
-= 1.1 =
+= 1.1.0 =
 * JavaScript issue fix.
 = 1.0.2.1 =
 * Minor fix.
@@ -158,7 +158,7 @@ It depends on many factors, but the one that has given us the best results is th
 = 1.0.1 =
 * Minor fix.
 * New screenshot.
-= 1.0 =
+= 1.0.0 =
 * Added Google Maps API Key.
 * Added automatic search in both APIs in case of no results in the selected API.
 * Added the replacement of the select field by an input field if no results are found in either API.
@@ -184,16 +184,16 @@ It depends on many factors, but the one that has given us the best results is th
 * Cloning original CSS class field.
 = 0.3.1 =
 * Fixed incompatibility with websites with an SSL certificate.
-= 0.3 =
+= 0.3.0 =
 * Added GeoNames API support.
 * New settings screen to select the API.
 * New screenshot.
 = 0.2.1 =
 * New call to Google Maps API.
-= 0.2 =
+= 0.2.0 =
 * Fixed JavaScript bugs.
 * Added state name selection.
-= 0.1 =
+= 0.1.0 =
 * Initial version.
 
 == Upgrade Notice ==

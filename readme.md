@@ -162,7 +162,7 @@ Depende de muchos factores, pero la que mejores resultados nos ha dado es la API
 
 - Arreglo menor.
 
-### 1.3
+### 1.3.0
 
 - Añadida nueva funcionalidad para bloquear los campos. **Actualización patrocinada por [Gardiun](https://gardiun.com/)**.
 - Nuevas funciones y controles JavaScript.
@@ -178,7 +178,7 @@ Depende de muchos factores, pero la que mejores resultados nos ha dado es la API
 
 - Arreglo menor.
 
-### 1.2
+### 1.2.0
 
 - Añadidos dos nuevos campos para poder personalizar los textos.
 
@@ -190,7 +190,7 @@ Depende de muchos factores, pero la que mejores resultados nos ha dado es la API
 
 - Arreglo menor.
 
-### 1.1
+### 1.1.0
 
 - Reparación de error de JavaScript.
 
@@ -233,7 +233,7 @@ Depende de muchos factores, pero la que mejores resultados nos ha dado es la API
 - Arreglo menor.
 - Nueva captura de pantalla.
 
-### 1.0
+### 1.0.0
 
 - Añadida la Clave de API de Google Maps.
 - Añadida búsqueda automática en ambas APIs en caso de no encontrar resultados en la API seleccionada.
@@ -281,7 +281,7 @@ Depende de muchos factores, pero la que mejores resultados nos ha dado es la API
 
 - Arreglo de incompatibilidad con sitios web con certificado SSL.
 
-### 0.3
+### 0.3.0
 
 - Añadido soporte para la API de GeoNames.
 - Nueva pantalla de configuración para seleccionar API.
@@ -291,12 +291,12 @@ Depende de muchos factores, pero la que mejores resultados nos ha dado es la API
 
 - Nueva llamada a la API de Google Maps.
 
-### 0.2
+### 0.2.0
 
 - Se han corregido errores de JavaScript.
 - Se ha añadido la selección del nombre de la provincia (estado).
 
-### 0.1
+### 0.1.0
 
 - Versión inicial.
 
