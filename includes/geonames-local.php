@@ -737,7 +737,11 @@ function apg_city_refresh_data() {
 function apg_city_api_lookup() {
 	check_ajax_referer( 'apg_city_lookup', 'nonce' );
 
-	$api      = isset( $_POST['api'] ) ? sanitize_key( wp_unslash( $_POST['api'] ) ) : '';
+	// La API la decide siempre la configuración de la tienda, nunca la petición: el navegador
+	// sigue enviando «api» (las versiones anteriores lo leían), pero aquí no se tiene en cuenta.
+	// Si no, cualquier visitante podría consultar Google con la clave de una tienda que usa GeoNames.
+	$settings = apg_city_get_settings();
+	$api      = (string) $settings['api'];
 	$postcode = isset( $_POST['postcode'] ) ? apg_city_validate_postcode( sanitize_text_field( wp_unslash( $_POST['postcode'] ) ) ) : '';
 	$country  = isset( $_POST['country'] ) ? apg_city_validate_country( sanitize_text_field( wp_unslash( $_POST['country'] ) ) ) : '';
 	$lang     = isset( $_POST['lang'] ) ? sanitize_text_field( wp_unslash( $_POST['lang'] ) ) : '';
@@ -778,7 +782,6 @@ function apg_city_api_lookup() {
 		wp_send_json_error( [ 'message' => __( 'Too many lookups, please try again in a few minutes.', 'wc-apg-city' ) ], 429 );
 	}
 
-	$settings = apg_city_get_settings();
 	$rows     = [];
 
 	if ( 'geonames' === $api ) {

@@ -11,7 +11,7 @@ Requires at least: 5.1
 Tested up to: 7.2
 Requires PHP: 7.4
 
-Stable tag: 2.2.1
+Stable tag: 2.2.2
 
 WC requires at least: 5.6
 
@@ -80,6 +80,9 @@ Depende de muchos factores, pero la que mejores resultados nos ha dado es la API
 **WC - APG City** es un plugin gratuito. **Art Project Group** no proporciona soporte técnico gratuito, pero ofrece un servicio de [soporte técnico](https://artprojectgroup.es/tienda/soporte-tecnico) de pago para instalación y configuración.
 
 ## Changelog
+
+### 2.2.2
+- Seguridad: las consultas de códigos postales usan siempre la API elegida en los ajustes, así que un visitante ya no puede gastar la cuota de Google de la tienda si está elegido GeoNames.
 
 ### 2.2.1
 - Los enlaces a la web, a la documentación, a la donación y al soporte se abren en el idioma de quien mira la pantalla.

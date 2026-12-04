@@ -5,7 +5,7 @@ Tags: city, state, postcode, geonames, google maps
 Requires at least: 5.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.2.1
+Stable tag: 2.2.2
 WC requires at least: 5.6
 WC tested up to: 11.2.1
 License: GNU General Public License v3 or later
@@ -66,6 +66,8 @@ It depends on many factors, but the one that has given us the best results is th
 3. Screenshot of WC - APG City. Billing and shipping forms. Checkout block.
 
 == Changelog ==
+= 2.2.2 =
+* Security: postcode lookups always use the API chosen in the settings, so visitors can no longer spend the shop's Google quota when GeoNames is selected.
 = 2.2.1 =
 * The links to the website, the documentation, the donation and the support now open in the language of whoever is looking at the screen.
 = 2.2.0 =
@@ -197,6 +199,8 @@ It depends on many factors, but the one that has given us the best results is th
 * Initial version.
 
 == Upgrade Notice ==
+= 2.2.2 =
+* Security update: postcode lookups always use the API chosen in the settings.
 = 2.1.2 =
 * Fixes the city field on classic checkouts, broken since 2.1.0. Update recommended.
 = 2.1.1 =

@@ -2,7 +2,7 @@
 /*
 Plugin Name: WC - APG City
 Requires Plugins: woocommerce
-Version: 2.2.1
+Version: 2.2.2
 Plugin URI: https://wordpress.org/plugins/wc-apg-city/
 Description: Adds automatic city detection from postcode to WooCommerce.
 Author URI: https://artprojectgroup.es/
@@ -11,7 +11,6 @@ License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 5.1
 Requires PHP: 7.4
-Tested up to: 7.2
 WC requires at least: 5.6
 WC tested up to: 11.2.1
 Text Domain: wc-apg-city
@@ -35,7 +34,7 @@ define( 'DIRECCION_apg_city', plugin_basename( __FILE__ ) );
  * Constante con la versión actual del plugin.
  * @var string
  */
-define( 'VERSION_apg_city', '2.2.1' );
+define( 'VERSION_apg_city', '2.2.2' );
 
 /**
  * Devuelve los ajustes del plugin con todas las claves presentes.
